@@ -15,8 +15,9 @@ Lahore-based software developer building REST APIs and full-stack web apps with 
 ---
 
 ### Credentials
-- [HackerRank SQL (Advanced)](https://www.hackerrank.com/certificates/be6066c0984a) · [HackerRank CSS (Basic)](https://www.hackerrank.com/certificates/5b1e2fe46d5b) · [OneRoadmap AI Engineer](https://www.oneroadmap.io/skills/ai/certificate/CERT-C4B13525)
-- 
+- [HackerRank SQL (Advanced)](https://www.hackerrank.com/certificates/be6066c0984a)
+· [HackerRank CSS (Basic)](https://www.hackerrank.com/certificates/5b1e2fe46d5b)
+· [OneRoadmap AI Engineer](https://www.oneroadmap.io/skills/ai/certificate/CERT-C4B13525) 
 ---
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/mukarram-hassan-35a8672b8/) · [Email](mailto:infinitycoder88@gmail.com)
