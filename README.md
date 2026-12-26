@@ -11,7 +11,7 @@ Lahore-based software developer building REST APIs and full-stack web apps with 
 ### Experience
 - **Backend Development Intern** — PNY Trainings, Arfa Karim Tower *(Dec 2026 – Feb 2027)*
 - **Product Operations & Infrastructure Intern** — Proviloops International *(Sep 2026 – Nov 2026)*
-- **Frontend Development Intern** — DevelopersHub Corporation *(Remote, 3 Months)*
+- **FullStack Development Intern** — DevelopersHub Corporation *(Remote, 3 Months)*
 ---
 
 ### Credentials
