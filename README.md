@@ -1,6 +1,6 @@
 # Mukarram Hassan
 
-**Full-Stack MERN Developer | Backend Dev Intern @ PNY Trainings | BSCS, GCUL (2022–2026)**
+**AI Full-Stack MERN Developer | Backend Dev Intern @ PNY Trainings | BSCS, GCUL (2022–2026)**
 Lahore-based software developer building REST APIs and full-stack web apps with **MongoDB, Express.js, React.js, and Node.js**. Available for Associate Software Engineer / Full-Stack roles starting **February 2027**.
 
 ---
